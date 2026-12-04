@@ -1,0 +1,9 @@
+[tool.flet.app]
+product = "MiMu"
+description = "MiMu ride‑and‑rental mobile app"
+language = "en"
+copyright = "Copyright (C) 2026"
+
+[tool.flet.android]
+package_name = "com.yourname.mimu"
+app_name = "MiMu"

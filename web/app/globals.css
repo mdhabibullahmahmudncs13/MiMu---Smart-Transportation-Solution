@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-canvas: #ffffff;
+  --color-ink: #222222;
+  --color-body: #3f3f3f;
+  --color-muted: #6a6a6a;
+  --color-primary: #ff385c;
+  --color-primary-active: #e00b41;
+  --color-hairline: #dddddd;
+  --color-hairline-soft: #ebebeb;
+  --color-surface-soft: #f7f7f7;
+  --color-surface-strong: #f2f2f2;
+  --color-error: #c13515;
+}
+
+body {
+  font-family: "Airbnb Cereal VF", Circular, Inter, -apple-system, system-ui,
+    Roboto, "Helvetica Neue", sans-serif;
+  color: var(--color-ink);
+  background-color: var(--color-canvas);
+  line-height: 1.5;
+  text-align: start;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Accessible visually-hidden utility (keeps focusable skip-links visible on focus) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Design-system text-input & post-interaction validation */
+.mimu-input {
+  width: 100%;
+  min-block-size: 3.5rem;
+  padding: 0.875rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--color-hairline);
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: max(1rem, 1em);
+  transition: border-color 150ms ease;
+}
+
+.mimu-input::placeholder {
+  color: var(--color-muted);
+}
+
+.mimu-input:focus {
+  outline: none;
+  border: 2px solid var(--color-ink);
+}
+
+.mimu-input:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.mimu-input:is(:user-invalid, .user-invalid-fallback) {
+  border-color: var(--color-error);
+}
+
+.mimu-error-msg {
+  display: none;
+  color: var(--color-error);
+  font-size: 0.875rem;
+  margin-block-start: 0.25rem;
+}
+
+.mimu-input:is(:user-invalid, .user-invalid-fallback) + .mimu-error-msg {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+/* Active underline indicator for product-nav & panel tabs (non-color indicator + forced-colors safe) */
+.mimu-tab-indicator {
+  position: relative;
+}
+
+.mimu-tab-indicator[aria-current="page"]::after,
+.mimu-tab-indicator[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  border-block-end: 2px solid var(--color-ink);
+}
+
+/* Native <dialog> modal scroll containment & scrim */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Popover fallback for older browsers */
+@supports not selector(:popover-open) {
+  [popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+/* Forced Colors Mode support */
+@media (forced-colors: active) {
+  .mimu-tab-indicator[aria-current="page"]::after,
+  .mimu-tab-indicator[aria-selected="true"]::after {
+    border-block-end-color: Highlight;
+  }
+
+  :where(a:any-link, button, input, select, textarea):focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

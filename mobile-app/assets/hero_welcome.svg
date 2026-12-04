@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <!-- Sky pastel golden-hour gradient -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE9DF"/>
+      <stop offset="35%" stop-color="#FFF4EE"/>
+      <stop offset="68%" stop-color="#FFFBF8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <!-- Golden hour sun glow -->
+    <radialGradient id="sunGlow" cx="0.72" cy="0.22" r="0.38">
+      <stop offset="0%" stop-color="#FFD2BD" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#FFE5D8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFF4EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Skyline gradient -->
+    <linearGradient id="skylineGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7D5C8"/>
+      <stop offset="100%" stop-color="#FCECE5"/>
+    </linearGradient>
+
+    <linearGradient id="skylineFrontGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1C3B2"/>
+      <stop offset="100%" stop-color="#FAE3DA"/>
+    </linearGradient>
+
+    <!-- Car body coral-red gradient -->
+    <linearGradient id="carBodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF5C77"/>
+      <stop offset="55%" stop-color="#FF3B5C"/>
+      <stop offset="100%" stop-color="#DE2344"/>
+    </linearGradient>
+
+    <!-- Car roof / highlight gradient -->
+    <linearGradient id="carRoofGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF748C"/>
+      <stop offset="100%" stop-color="#FF3B5C"/>
+    </linearGradient>
+
+    <!-- Window glass gradient -->
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="100%" stop-color="#F7EAE4"/>
+    </linearGradient>
+
+    <!-- Road gradient -->
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5ECE8"/>
+      <stop offset="65%" stop-color="#FAF6F4"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <!-- Soft ground shadow -->
+    <radialGradient id="shadowGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#222222" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#222222" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#222222" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Bottom 25% pure white fade -->
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="66%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="79%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="87%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Sky -->
+  <rect width="800" height="1000" fill="url(#skyGrad)"/>
+  <rect width="800" height="750" fill="url(#sunGlow)"/>
+
+  <!-- Soft Sun Orb -->
+  <circle cx="585" cy="210" r="56" fill="#FFD1B8" opacity="0.7"/>
+  <circle cx="585" cy="210" r="38" fill="#FFE8DB" opacity="0.85"/>
+
+  <!-- Soft Rounded Clouds -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <rect x="95" y="150" width="130" height="34" rx="17"/>
+    <circle cx="135" cy="148" r="24"/>
+    <circle cx="172" cy="142" r="28"/>
+    <circle cx="202" cy="154" r="18"/>
+
+    <rect x="520" y="118" width="145" height="32" rx="16"/>
+    <circle cx="560" cy="116" r="22"/>
+    <circle cx="600" cy="110" r="26"/>
+    <circle cx="635" cy="120" r="17"/>
+
+    <rect x="310" y="210" width="96" height="24" rx="12" opacity="0.75"/>
+    <circle cx="345" cy="208" r="16" opacity="0.75"/>
+    <circle cx="375" cy="210" r="14" opacity="0.75"/>
+  </g>
+
+  <!-- Minimalist City Skyline (Back Layer) -->
+  <g fill="url(#skylineGrad)">
+    <rect x="40" y="340" width="68" height="200" rx="14"/>
+    <rect x="122" y="295" width="76" height="245" rx="16"/>
+    <rect x="215" y="365" width="64" height="175" rx="12"/>
+    <rect x="330" y="325" width="72" height="215" rx="16"/>
+    <rect x="445" y="285" width="82" height="255" rx="18"/>
+    <rect x="545" y="350" width="66" height="190" rx="14"/>
+    <rect x="630" y="310" width="78" height="230" rx="16"/>
+    <rect x="720" y="365" width="55" height="175" rx="12"/>
+  </g>
+
+  <!-- Minimalist City Skyline (Front Layer) -->
+  <g fill="url(#skylineFrontGrad)">
+    <rect x="80" y="400" width="74" height="140" rx="14"/>
+    <rect x="175" y="425" width="68" height="115" rx="12"/>
+    <rect x="380" y="395" width="78" height="145" rx="16"/>
+    <rect x="485" y="420" width="70" height="120" rx="14"/>
+    <rect x="585" y="390" width="76" height="150" rx="16"/>
+    <rect x="680" y="430" width="68" height="110" rx="12"/>
+  </g>
+
+  <!-- Faint Curved Route Line in Background -->
+  <path d="M 110 510 C 170 360, 290 360, 340 270 C 385 190, 470 185, 515 245"
+        fill="none" stroke="#FF3B5C" stroke-width="4" stroke-linecap="round"
+        stroke-dasharray="10 12" opacity="0.4"/>
+
+  <!-- Location Pin on Route -->
+  <g transform="translate(515, 225)">
+    <ellipse cx="0" cy="30" rx="14" ry="4" fill="#FF3B5C" opacity="0.18"/>
+    <path d="M 0 -24 C -15 -24, -26 -12, -26 2 C -26 18, 0 32, 0 32 C 0 32, 26 18, 26 2 C 26 -12, 15 -24, 0 -24 Z"
+          fill="#FF3B5C"/>
+    <circle cx="0" cy="0" r="10" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Stylized Rounded Trees -->
+  <g>
+    <rect x="115" y="492" width="8" height="45" rx="4" fill="#D5ABA0"/>
+    <circle cx="119" cy="482" r="28" fill="#FFD1BE"/>
+    <circle cx="112" cy="476" r="18" fill="#FFE0D2"/>
+
+    <rect x="676" y="498" width="8" height="42" rx="4" fill="#D5ABA0"/>
+    <circle cx="680" cy="488" r="25" fill="#FFD1BE"/>
+    <circle cx="686" cy="482" r="16" fill="#FFE0D2"/>
+  </g>
+
+  <!-- Street / Road Surface -->
+  <path d="M 0 532 L 800 532 L 800 1000 L 0 1000 Z" fill="url(#roadGrad)"/>
+  <rect x="0" y="530" width="800" height="8" fill="#EBDAD3"/>
+
+  <!-- Subtle Road Lane Dashes -->
+  <g fill="#E5D5CE" opacity="0.7">
+    <rect x="60" y="618" width="76" height="8" rx="4"/>
+    <rect x="190" y="618" width="76" height="8" rx="4"/>
+    <rect x="530" y="618" width="76" height="8" rx="4"/>
+    <rect x="660" y="618" width="76" height="8" rx="4"/>
+  </g>
+
+  <!-- Soft Shadows under Vehicles -->
+  <ellipse cx="330" cy="672" rx="195" ry="24" fill="url(#shadowGrad)"/>
+  <ellipse cx="592" cy="670" rx="82" ry="15" fill="url(#shadowGrad)"/>
+
+  <!-- ========================================================= -->
+  <!-- FOREGROUND: Coral-Red Compact Car (Centered-Left)         -->
+  <!-- ========================================================= -->
+  <g transform="translate(135, 452)">
+    <!-- Cabin / Roof -->
+    <path d="M 85 78 C 98 30, 138 14, 215 14 C 282 14, 322 32, 344 78 Z"
+          fill="url(#carRoofGrad)"/>
+
+    <!-- Side Windows -->
+    <path d="M 108 76 C 118 42, 145 28, 194 28 L 194 76 Z"
+          fill="url(#glassGrad)"/>
+    <path d="M 210 28 L 265 28 C 296 28, 316 44, 326 76 L 210 76 Z"
+          fill="url(#glassGrad)"/>
+
+    <!-- Window Pillar -->
+    <rect x="194" y="26" width="16" height="52" rx="4" fill="#FF3B5C"/>
+
+    <!-- Smiling Passenger Waving from Front Window -->
+    <g transform="translate(262, 52)">
+      <!-- Torso / Shirt -->
+      <path d="M -20 24 C -20 8, 20 8, 20 24 Z" fill="#FFE6DC"/>
+      <!-- Waving Arm & Hand -->
+      <path d="M 16 14 C 26 6, 36 -4, 40 -14" fill="none" stroke="#F4B69C" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="41" cy="-16" r="6" fill="#F4B69C"/>
+      <!-- Neck -->
+      <rect x="-5" y="2" width="10" height="10" rx="4" fill="#F4B69C"/>
+      <!-- Head -->
+      <circle cx="0" cy="-8" r="16" fill="#F8C4AD"/>
+      <!-- Hair (dark charcoal) -->
+      <path d="M -16 -10 C -16 -24, 16 -26, 16 -10 C 12 -16, -6 -18, -16 -10 Z" fill="#222222"/>
+      <!-- Eyes & Friendly Smile -->
+      <circle cx="-5" cy="-8" r="2" fill="#222222"/>
+      <circle cx="5" cy="-8" r="2" fill="#222222"/>
+      <path d="M -5 -2 Q 0 4 5 -2" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+      <!-- Rosy Cheeks -->
+      <circle cx="-9" cy="-4" r="2.5" fill="#FF6B85" opacity="0.5"/>
+      <circle cx="9" cy="-4" r="2.5" fill="#FF6B85" opacity="0.5"/>
+    </g>
+
+    <!-- Main Lower Car Body -->
+    <path d="M 38 78 L 352 78 C 384 78, 402 96, 402 128 L 402 162 C 402 176, 390 186, 374 186 L 34 186 C 18 186, 8 174, 8 158 L 8 122 C 8 95, 20 78, 38 78 Z"
+          fill="url(#carBodyGrad)"/>
+
+    <!-- Subtle Side Body Highlight -->
+    <rect x="42" y="110" width="320" height="12" rx="6" fill="#FF7C92" opacity="0.35"/>
+
+    <!-- Door Handle -->
+    <rect x="218" y="98" width="24" height="7" rx="3.5" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Headlight (Warm Peach / Cream) -->
+    <path d="M 382 104 C 394 104, 402 112, 402 124 L 402 134 C 402 140, 396 144, 386 144 L 378 144 C 372 144, 368 138, 368 130 L 368 118 C 368 110, 374 104, 382 104 Z"
+          fill="#FFF2DC"/>
+
+    <!-- Taillight -->
+    <rect x="8" y="108" width="14" height="28" rx="6" fill="#FFB3C0"/>
+
+    <!-- Bumper Accent (Charcoal) -->
+    <rect x="18" y="170" width="374" height="12" rx="6" fill="#222222" opacity="0.16"/>
+
+    <!-- Wheel Arches -->
+    <circle cx="102" cy="184" r="46" fill="#222222" opacity="0.15"/>
+    <circle cx="312" cy="184" r="46" fill="#222222" opacity="0.15"/>
+
+    <!-- Rear Wheel -->
+    <g transform="translate(102, 186)">
+      <circle cx="0" cy="0" r="38" fill="#222222"/>
+      <circle cx="0" cy="0" r="22" fill="#FFF8F3"/>
+      <circle cx="0" cy="0" r="9" fill="#222222"/>
+    </g>
+
+    <!-- Front Wheel -->
+    <g transform="translate(312, 186)">
+      <circle cx="0" cy="0" r="38" fill="#222222"/>
+      <circle cx="0" cy="0" r="22" fill="#FFF8F3"/>
+      <circle cx="0" cy="0" r="9" fill="#222222"/>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FOREGROUND: Small Coral-Red Rental Scooter (Right)        -->
+  <!-- ========================================================= -->
+  <g transform="translate(525, 534)">
+    <!-- Rear Wheel -->
+    <g transform="translate(28, 108)">
+      <circle cx="0" cy="0" r="22" fill="#222222"/>
+      <circle cx="0" cy="0" r="11" fill="#FFF8F3"/>
+    </g>
+
+    <!-- Front Wheel -->
+    <g transform="translate(116, 108)">
+      <circle cx="0" cy="0" r="22" fill="#222222"/>
+      <circle cx="0" cy="0" r="11" fill="#FFF8F3"/>
+    </g>
+
+    <!-- Scooter Body / Deck -->
+    <path d="M 16 86 C 16 66, 36 58, 56 64 L 70 86 L 94 86 L 98 42 C 98 34, 106 30, 114 34 L 122 96 L 100 104 L 30 104 C 20 104, 16 96, 16 86 Z"
+          fill="#FF3B5C"/>
+
+    <!-- Footboard Accent -->
+    <rect x="58" y="88" width="44" height="8" rx="4" fill="#222222"/>
+
+    <!-- Seat (Cream / Charcoal) -->
+    <path d="M 32 54 C 32 46, 62 46, 68 54 C 72 60, 68 64, 58 64 L 38 64 C 32 64, 32 58, 32 54 Z"
+          fill="#222222"/>
+
+    <!-- Handlebar Stem & Grips -->
+    <line x1="106" y1="34" x2="100" y2="10" stroke="#222222" stroke-width="6" stroke-linecap="round"/>
+    <line x1="88" y1="10" x2="112" y2="10" stroke="#222222" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Headlight -->
+    <circle cx="114" cy="36" r="7" fill="#FFF2DC"/>
+
+    <!-- Fork -->
+    <line x1="110" y1="68" x2="116" y2="108" stroke="#222222" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Smooth Pure White Bottom 25% Fade -->
+  <rect x="0" y="0" width="800" height="1000" fill="url(#bottomFade)"/>
+</svg>
